@@ -4,7 +4,7 @@ The Ents Database will be a special type of database for storing information log
 
 For an overview of the concept and example applications please visit www.openpatterns.net/#ents
 
-Basic "White Paper" going over general theory, not going too far into code though: www.openpatterns.net/entsDescriptionAndAPI
+Basic "White Paper" going over general theory, not going too far into code though: www.openpatterns.net/entsDescriptionAndAPI.pdf
 
 Devised by Jason Stockwell at OpenPatterns for open use and development by all.
 
