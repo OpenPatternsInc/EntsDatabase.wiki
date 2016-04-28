@@ -10,4 +10,4 @@ Devised by Jason Stockwell at OpenPatterns for open use and development by all.
 
 LGPLv3
 
-(Looking for preliminary guidance on this project ;)
+I'm looking for guidance in certain areas. Those are Java Libraries and GPL licensing for Libraries.
