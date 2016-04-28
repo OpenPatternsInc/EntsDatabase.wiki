@@ -10,4 +10,4 @@ Devised by Jason Stockwell at OpenPatterns for open use and development by all.
 
 LGPLv3
 
-(Looking for guidance on this project ;)
+(Looking for preliminary guidance on this project ;)
