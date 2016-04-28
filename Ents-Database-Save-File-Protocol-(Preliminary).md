@@ -24,6 +24,8 @@ The arbitrary separator "@#" (at-hashtag) will act as the separator of variables
 
 Each Ent's properties take up 4 lines of text. The first line is for UID, name and Info. Second line is for parents, 3rd for children, and 4th for exclusions.
 
+<i>Note: Exclusions are not supported yet, so there is just a blank fourth line for now.</i>
+
 Pseudo example:
 
 <code>[UID]#[name]@#[info]@#</code>
