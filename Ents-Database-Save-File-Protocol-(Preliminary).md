@@ -34,4 +34,6 @@ Pseudo example:
 
 <code>e[exclusionUID1]......</code>
 
+Right now we see that newlines are not supported in info/description text. This isn't intended for long.
+
 Some of the elements, like the leading p, c and e are superfluous, but help make the files human readable at least initially for testing purposes. I expect to leave this protocol soon enough, this is just for documentation purposes.
