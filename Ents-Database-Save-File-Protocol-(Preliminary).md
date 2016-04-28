@@ -1,4 +1,4 @@
-This is a description of the protocol for generating a plain text file containing the properties of the Ents in a database, sufficient to allow them to be loaded back. The protocol is documented here, even in it's inefficient ways, just so people can understand the code. The entire database is loaded into memory for now, just to show the and test the special functionality easily seen even in small data sets.
+This is a description of the protocol for generating a plain text file containing the properties of the Ents in a database, sufficient to allow them to be loaded back. The protocol is documented here, even in it's inefficient ways, just so people can understand the code. The entire database is loaded into memory for now, just to test the interface and features.
 
 The protocol is implemented in openpatterns.ents_database_library.IO which handles reading and writing to file of the databases.
 
