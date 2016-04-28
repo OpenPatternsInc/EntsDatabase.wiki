@@ -4,7 +4,7 @@ The protocol is implemented in openpatterns.ents_database_library.IO which handl
 
 This is obviously not an efficient implementation of a database, but it's more than enough to accommodate the types of databases which will be initially created with only a few thousand nodes or so. We'll have to see how it scales and then determine proper steps forward form there. It won't be difficult to change this protocol.
 
-# Properties of Ents
+## Properties of Ents
 Ents have essentially 6 properties in the basic Ents Database protocol.
 
 Each Ent in a database has a unique name, a unique identifier, a description/info, and a list of its direct parents, children and exclusions.
@@ -15,12 +15,12 @@ An Ent's info is the place to describe what a group or entity entails, so a maxi
 
 Unique Identifiers (UIDs) will be random unsigned integers. This is how parents and children are referenced.
 
-# Characters
+## Characters
 Looks like UTF-8 is a sufficient charset. No real reasoning behind this as of yet, but no reason to use another. We want support for international characters, so perhaps this is insufficient.
 
 The arbitrary separator "@#" (at-hashtag) will act as the separator of variables. Thus this sequence is illegal in a names and info.
 
-# Protocol
+## Protocol
 
 Each Ent's properties take up 4 lines of text. The first line is for UID, name and Info. Second line is for parents, 3rd for children, and 4th for exclusions.
 
